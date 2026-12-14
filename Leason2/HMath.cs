@@ -25,22 +25,24 @@ namespace Leaspm2
             int count;
             try
             {
-                count = Convert.ToInt32(Console.ReadLine());
+                count = int.Parse(Console.ReadLine());
             }
-            catch
+            catch (Exception e)
             {
+                Console.WriteLine(e);
                 return getArray();
             }
-            
+         
+
             if (count <= 0)
             {
                 return getArray();
             }
             var array = new int[count];
-            for (int i = 0; i < Convert.ToInt32(count); i++)
+            for (int i = 0; i < count; i++)
             {
                 Console.Write($"Заполните число {i+1}: ");
-                array[i] = Convert.ToInt32(Console.ReadLine());
+                array[i] = int.Parse(Console.ReadLine());
             }
             return array;
         }
