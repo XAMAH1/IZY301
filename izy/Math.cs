@@ -8,7 +8,7 @@ namespace Leason1
 {
     public class Math
     {
-        private int sum(int[] numbers)
+        public int sum(int[] numbers)
         {
             var result = 0;
 
@@ -17,10 +17,10 @@ namespace Leason1
                 result += number;
             }
 
-            return 0;
+            return result;
         }
 
-        internal int Max(int[] numbers)
+        public int Max(int[] numbers)
         {
             var result = numbers[0];
             foreach (var number in numbers)
@@ -34,7 +34,7 @@ namespace Leason1
         }
 
 
-        protected int Min(int[] numbers)
+        public int Min(int[] numbers)
         {
             var result = numbers[0];
             foreach (var number in numbers)
@@ -47,11 +47,11 @@ namespace Leason1
             return result;
         }
 
-        public int factorial(int number)
+        public Int64 factorial(int number)
         {
-            var result = 0;
+            var result = 1;
 
-            for (int i = 0; i < number; i++)
+            for (int i = 1; i <= number; i++)
             {
                 result *= i;
             }
